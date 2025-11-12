@@ -1,0 +1,275 @@
+Timestamp,What is your age?,What is your gender?," On average, how many hours per day do you spend on social media?",How would you rate your current stress level due to academic or personal life?,"On average, how many hours do you sleep per night?","How often do you experience mood variations (feeling happy, sad, anxious, etc.)?",How would you rate your interest and focus on daily activities or studies?,Are you currently experiencing any health issues (physical or mental)?,How frequently do you post on social media?,How actively do you engage with communities or groups on social media?,Do you receive emotional or social support from friends or groups on social media?,"How would you describe your level of activity on social media (liking, commenting, posting)?",How has your use of social media affected your academic performance?,"Have you experienced any mental health issues in the past year (depression, anxiety, etc.)?",How often do you feel lonely or isolated after using social media?,"On average, how much time do you spend with your family each day (in-person or virtually)?"
+10/25/2024 11:44:39,18,Female,1-3 hours,Moderate,6-8 hours,Very frequently,Moderate,No,Rarely,Occasionally involved,"No, not really",Moderate,Slightly negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 12:12:51,20,Male,3-5 hours,High,4-6 hours,Occasionally,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",High,No effect,No,Sometimes,More than 2 hours
+10/25/2024 12:14:11,19,Female,Less than 1 hour,Moderate,6-8 hours,Occasionally,Moderate,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,No,Never,1-2 hours
+10/25/2024 12:14:24,20,Male,3-5 hours,Moderate,4-6 hours,Often,Moderate,Yes,Rarely,Occasionally involved,"No, not really",Low,Moderately negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 12:15:59,20,Female,Less than 1 hour,High,4-6 hours,Occasionally,Moderate,No,Rarely,Not involved,"No, never",High,No effect,No,Never,1-2 hours
+10/25/2024 12:16:30,19,Female,3-5 hours,Moderate,6-8 hours,Occasionally,Moderate,No,Once a week,Occasionally involved,"Yes, sometimes",Moderate,Slightly negative,No,Often,More than 2 hours
+10/25/2024 12:17:50,19,Male,1-3 hours,Moderate,6-8 hours,Often,Moderate,Yes,Rarely,Occasionally involved,"Yes, frequently",Moderate,No effect,No,Sometimes,1-2 hours
+10/25/2024 12:19:56,19,Female,More than 5 hours,Very high,More than 8 hours,Occasionally,Very low,Yes,Rarely,Highly involved,"Yes, sometimes",High,Moderately negative,No,Often,1-2 hours
+10/25/2024 12:20:33,19,Female,1-3 hours,Moderate,6-8 hours,Very frequently,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Moderate,Moderately negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 12:21:42,21,Female,Less than 1 hour,High,4-6 hours,Occasionally,Moderate,Yes,Rarely,Not involved,"No, not really",Very low,Slightly negative,Yes,Rarely,1-2 hours
+10/25/2024 12:23:42,19,Female,3-5 hours,High,4-6 hours,Occasionally,Moderate,No,Rarely,Moderately involved,"No, not really",Moderate,Moderately negative,No,Rarely,Less than 30 minutes
+10/25/2024 12:25:49,19,Female,More than 5 hours,High,4-6 hours,Occasionally,Moderate,Yes,Rarely,Occasionally involved,"Yes, frequently",Moderate,Moderately negative,Yes,Rarely,More than 2 hours
+10/25/2024 12:26:59,20,Male,More than 5 hours,Moderate,6-8 hours,Occasionally,High,No,A few times a week,Moderately involved,"Yes, frequently",Very high,Positive,No,Never,More than 2 hours
+10/25/2024 12:27:08,20,Female,1-3 hours,Moderate,6-8 hours,Often,Moderate,Yes,Rarely,Occasionally involved,"Yes, frequently",Very low,Slightly negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 12:28:11,19,Female,1-3 hours,Moderate,6-8 hours,Often,Moderate,No,Rarely,Not involved,"Yes, sometimes",Moderate,Slightly negative,No,Never,More than 2 hours
+10/25/2024 12:28:16,19,Female,3-5 hours,High,4-6 hours,Occasionally,Moderate,No,Rarely,Not involved,"No, not really",Very low,Moderately negative,Yes,Rarely,1-2 hours
+10/25/2024 12:28:20,20,Female,1-3 hours,Moderate,4-6 hours,Often,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",High,Moderately negative,No,Rarely,More than 2 hours
+10/25/2024 12:29:56,20,Female,More than 5 hours,Moderate,4-6 hours,Often,Moderate,Yes,Rarely,Not involved,"Yes, sometimes",Moderate,Moderately negative,No,Sometimes,More than 2 hours
+10/25/2024 12:30:37,20,Female,1-3 hours,Moderate,6-8 hours,Often,Moderate,No,Rarely,Not involved,"No, never",Moderate,Slightly negative,No,Never,30 minutes to 1 hour
+10/25/2024 12:30:41,19,Female,3-5 hours,Moderate,6-8 hours,Often,Moderate,No,Rarely,Not involved,"Yes, frequently",Low,Positive,No,Sometimes,More than 2 hours
+10/25/2024 12:31:45,20,Female,3-5 hours,Very high,6-8 hours,Often,Low,Yes,Rarely,Not involved,"No, never",Moderate,Slightly negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 12:31:47,21,Male,1-3 hours,High,6-8 hours,Very frequently,High,Yes,Daily,Occasionally involved,"Yes, sometimes",High,Moderately negative,No,Rarely,Less than 30 minutes
+10/25/2024 12:35:27,19,Female,1-3 hours,High,6-8 hours,Often,High,Yes,Rarely,Not involved,"Yes, sometimes",Low,Slightly negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 12:35:59,20,Female,More than 5 hours,High,4-6 hours,Very frequently,Very low,No,Rarely,Not involved,"No, not really",Very high,Slightly negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 12:37:20,18,Male,3-5 hours,High,6-8 hours,Occasionally,Moderate,No,Rarely,Moderately involved,"Yes, frequently",Very low,Moderately negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 12:37:25,18,Female,More than 5 hours,Moderate,6-8 hours,Very frequently,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Very low,Moderately negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 12:37:47,18,Male,3-5 hours,Moderate,6-8 hours,Often,Moderate,Yes,Rarely,Not involved,"No, never",Very low,Slightly negative,Yes,Always,Less than 30 minutes
+10/25/2024 12:38:54,20,Female,1-3 hours,Moderate,6-8 hours,Occasionally,Moderate,No,Rarely,Not involved,"No, not really",High,No effect,No,Rarely,More than 2 hours
+10/25/2024 12:39:11,19,Female,1-3 hours,High,4-6 hours,Often,Low,No,Rarely,Occasionally involved,"Yes, sometimes",Very low,Positive,No,Often,30 minutes to 1 hour
+10/25/2024 12:43:07,19,Female,Less than 1 hour,Moderate,6-8 hours,Occasionally,Moderate,Yes,Rarely,Not involved,"No, never",Low,Moderately negative,No,Never,Less than 30 minutes
+10/25/2024 12:44:38,20,Male,1-3 hours,Moderate,6-8 hours,Often,High,No,Once a week,Moderately involved,"Yes, sometimes",Very high,Moderately negative,Yes,Often,More than 2 hours
+10/25/2024 12:47:26,19,Female,Less than 1 hour,Moderate,6-8 hours,Occasionally,High,No,Once a week,Moderately involved,"No, not really",Low,Positive,No,Rarely,1-2 hours
+10/25/2024 12:48:10,19,Female,3-5 hours,High,6-8 hours,Occasionally,High,No,Rarely,Not involved,"No, not really",Very low,Slightly negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 12:50:02,20,Female,3-5 hours,Moderate,6-8 hours,Often,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Very low,Slightly negative,No,Rarely,1-2 hours
+10/25/2024 12:52:44,20,Male,1-3 hours,Moderate,6-8 hours,Rarely,High,No,Rarely,Not involved,"No, not really",Very low,Moderately negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 12:54:17,19,Male,1-3 hours,High,6-8 hours,Very frequently,Moderate,Yes,Rarely,Moderately involved,"Yes, sometimes",Moderate,Moderately negative,Yes,Rarely,1-2 hours
+10/25/2024 13:07:04,20,Female,3-5 hours,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Moderately involved,"Yes, sometimes",Moderate,Moderately negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 13:09:17,20,Female,Less than 1 hour,High,6-8 hours,Occasionally,Moderate,Yes,Rarely,Not involved,"Yes, sometimes",Very low,Slightly negative,Yes,Sometimes,1-2 hours
+10/25/2024 13:09:57,20,Female,3-5 hours,High,6-8 hours,Very frequently,Moderate,No,Rarely,Moderately involved,"Yes, sometimes",Moderate,Slightly negative,No,Sometimes,1-2 hours
+10/25/2024 13:11:27,21,Female,1-3 hours,High,4-6 hours,Often,High,Yes,Once a week,Occasionally involved,"No, not really",Moderate,Moderately negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 13:14:10,20,Male,3-5 hours,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Occasionally involved,"No, not really",Low,Moderately negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 13:15:13,19,Female,3-5 hours,High,6-8 hours,Very frequently,Low,No,Rarely,Highly involved,"Yes, sometimes",Low,Positive,No,Often,More than 2 hours
+10/25/2024 13:16:52,17,Female,More than 5 hours,High,More than 8 hours,Very frequently,High,Yes,A few times a week,Moderately involved,"No, not really",Moderate,Highly negative,Yes,Sometimes,More than 2 hours
+10/25/2024 13:17:56,20,Female,More than 5 hours,Moderate,More than 8 hours,Very frequently,Moderate,No,A few times a week,Occasionally involved,"Yes, sometimes",Moderate,Highly negative,No,Always,Less than 30 minutes
+10/25/2024 13:20:53,20,Female,1-3 hours,High,4-6 hours,Occasionally,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Low,Moderately negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 13:23:15,19,Female,1-3 hours,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Occasionally involved,"No, never",Low,Moderately negative,No,Sometimes,1-2 hours
+10/25/2024 13:24:39,20,Female,1-3 hours,High,6-8 hours,Occasionally,Moderate,Yes,Rarely,Occasionally involved,"No, not really",Moderate,Moderately negative,Yes,Rarely,30 minutes to 1 hour
+10/25/2024 13:25:17,20,Female,3-5 hours,Moderate,4-6 hours,Often,Moderate,No,Rarely,Not involved,"No, not really",Very low,Slightly negative,No,Rarely,More than 2 hours
+10/25/2024 13:46:24,19,Female,1-3 hours,Moderate,6-8 hours,Often,Moderate,No,A few times a week,Occasionally involved,"Yes, sometimes",Low,Slightly negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 13:50:39,19,Female,3-5 hours,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Not involved,"No, never",Moderate,No effect,No,Rarely,More than 2 hours
+10/25/2024 13:52:07,21,Male,3-5 hours,High,6-8 hours,Very frequently,High,Yes,Several times a day,Moderately involved,"Yes, sometimes",Moderate,Moderately negative,Yes,Sometimes,1-2 hours
+10/25/2024 13:52:37,19,Female,More than 5 hours,Moderate,6-8 hours,Often,Moderate,No,Several times a day,Moderately involved,"Yes, sometimes",Moderate,Slightly negative,Yes,Sometimes,1-2 hours
+10/25/2024 13:55:34,19,Female,1-3 hours,High,6-8 hours,Often,High,Yes,Rarely,Not involved,"Yes, sometimes",Moderate,Slightly negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 14:03:41,19,Female,3-5 hours,Moderate,6-8 hours,Often,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Moderate,Slightly negative,No,Never,1-2 hours
+10/25/2024 15:05:57,20,Male,More than 5 hours,High,6-8 hours,Often,Low,No,Rarely,Not involved,"No, not really",Low,Slightly negative,Yes,Rarely,Less than 30 minutes
+10/25/2024 15:12:21,19,Female,1-3 hours,High,Less than 4 hours,Often,High,Yes,Rarely,Not involved,"Yes, sometimes",Moderate,Slightly negative,Yes,Rarely,30 minutes to 1 hour
+10/25/2024 15:27:36,19,Male,3-5 hours,Moderate,4-6 hours,Occasionally,Moderate,Yes,Rarely,Moderately involved,"Yes, sometimes",Low,Moderately negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 15:54:26,20,Male,3-5 hours,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Occasionally involved,"No, not really",Moderate,Moderately negative,No,Never,Less than 30 minutes
+10/25/2024 15:58:26,19,Female,Less than 1 hour,Moderate,6-8 hours,Occasionally,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Low,Moderately negative,No,Never,More than 2 hours
+10/25/2024 16:03:21,19,Female,More than 5 hours,Very high,6-8 hours,Very frequently,Moderate,No,Rarely,Not involved,"Yes, sometimes",Very low,No effect,No,Never,More than 2 hours
+10/25/2024 16:03:22,19,Female,More than 5 hours,Very high,6-8 hours,Very frequently,Moderate,No,Rarely,Not involved,"No, not really",Very low,No effect,No,Never,More than 2 hours
+10/25/2024 16:03:34,19,Female,3-5 hours,High,6-8 hours,Occasionally,Moderate,No,Rarely,Not involved,"No, not really",Low,Moderately negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 16:14:06,20,Female,3-5 hours,Low,6-8 hours,Very frequently,Moderate,Yes,Rarely,Not involved,"No, not really",Very low,Moderately negative,Yes,Sometimes,More than 2 hours
+10/25/2024 18:39:37,20,Female,More than 5 hours,Moderate,Less than 4 hours,Occasionally,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",High,Moderately negative,No,Rarely,Less than 30 minutes
+10/25/2024 18:40:33,19,Female,1-3 hours,Moderate,4-6 hours,Occasionally,Moderate,No,Once a week,Not involved,"Yes, frequently",Moderate,Slightly negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 18:41:17,18,Female,1-3 hours,Very high,4-6 hours,Often,High,No,A few times a week,Moderately involved,"No, not really",Moderate,Moderately negative,No,Sometimes,More than 2 hours
+10/25/2024 18:41:44,19,Female,3-5 hours,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Occasionally involved,"No, never",Low,No effect,No,Rarely,1-2 hours
+10/25/2024 18:44:54,17,Female,More than 5 hours,High,6-8 hours,Often,Low,Yes,Rarely,Occasionally involved,"Yes, sometimes",Moderate,Slightly negative,Yes,Rarely,More than 2 hours
+10/25/2024 18:47:24,19,Female,3-5 hours,Moderate,6-8 hours,Very frequently,Moderate,No,Rarely,Occasionally involved,"No, not really",Moderate,Slightly negative,No,Sometimes,Less than 30 minutes
+10/25/2024 18:49:32,20,Male,More than 5 hours,Very high,6-8 hours,Occasionally,Low,Yes,Several times a day,Not involved,"No, never",Very high,Highly negative,Yes,Always,30 minutes to 1 hour
+10/25/2024 18:50:17,22,Male,Less than 1 hour,Moderate,6-8 hours,Rarely,Moderate,No,A few times a week,Moderately involved,"No, not really",Low,Positive,No,Never,30 minutes to 1 hour
+10/25/2024 18:53:44,20,Female,Less than 1 hour,High,4-6 hours,Occasionally,Low,No,Once a week,Moderately involved,"No, not really",Moderate,Moderately negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 18:54:47,20,Female,1-3 hours,Moderate,6-8 hours,Often,Moderate,No,A few times a week,Moderately involved,"Yes, sometimes",Moderate,Slightly negative,No,Often,More than 2 hours
+10/25/2024 19:00:53,23,Male,More than 5 hours,Low,More than 8 hours,Rarely,Low,Yes,A few times a week,Moderately involved,"No, not really",High,Moderately negative,Yes,Never,1-2 hours
+10/25/2024 19:01:09,19,Female,3-5 hours,Moderate,6-8 hours,Occasionally,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Very low,Moderately negative,No,Rarely,1-2 hours
+10/25/2024 19:02:31,19,Female,3-5 hours,Very high,6-8 hours,Very frequently,Moderate,No,Rarely,Occasionally involved,"No, not really",Very low,Slightly negative,No,Sometimes,Less than 30 minutes
+10/25/2024 19:02:55,20,Female,More than 5 hours,High,6-8 hours,Often,Moderate,Yes,Rarely,Occasionally involved,"No, not really",Low,Slightly negative,Yes,Always,1-2 hours
+10/25/2024 19:03:24,20,Female,3-5 hours,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Not involved,"No, never",Very low,Slightly negative,No,Never,1-2 hours
+10/25/2024 19:03:35,19,Female,Less than 1 hour,Very high,Less than 4 hours,Occasionally,Moderate,Yes,Rarely,Not involved,"No, not really",Very low,Moderately negative,No,Never,30 minutes to 1 hour
+10/25/2024 19:04:11,18,Male,More than 5 hours,Moderate,More than 8 hours,Very frequently,High,No,Rarely,Not involved,"No, never",Very low,Moderately negative,No,Sometimes,More than 2 hours
+10/25/2024 19:05:03,20,Female,1-3 hours,Moderate,More than 8 hours,Often,Very high,Yes,Once a week,Occasionally involved,"No, not really",High,Highly negative,Yes,Often,30 minutes to 1 hour
+10/25/2024 19:05:18,24,Female,More than 5 hours,Moderate,6-8 hours,Occasionally,Moderate,Yes,Once a week,Moderately involved,"Yes, sometimes",Moderate,No effect,Yes,Rarely,1-2 hours
+10/25/2024 19:05:31,26,Female,1-3 hours,Very high,More than 8 hours,Very frequently,High,Yes,Once a week,Moderately involved,"Yes, frequently",Very low,Moderately negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 19:05:33,20,Male,3-5 hours,Moderate,6-8 hours,Occasionally,High,No,Rarely,Occasionally involved,"Yes, sometimes",High,No effect,No,Rarely,More than 2 hours
+10/25/2024 19:05:59,23,Female,1-3 hours,High,4-6 hours,Occasionally,Low,No,Once a week,Occasionally involved,"No, not really",Moderate,Moderately negative,No,Often,30 minutes to 1 hour
+10/25/2024 19:06:28,25,Female,3-5 hours,Moderate,6-8 hours,Often,Moderate,No,Rarely,Not involved,"Yes, sometimes",Moderate,Moderately negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 19:06:58,26,Female,3-5 hours,Moderate,6-8 hours,Often,High,No,A few times a week,Moderately involved,"No, not really",Moderate,Slightly negative,Yes,Sometimes,1-2 hours
+10/25/2024 19:07:28,22,Female,3-5 hours,High,6-8 hours,Very frequently,Very high,No,Several times a day,Highly involved,"No, never",Very high,Positive,No,Always,More than 2 hours
+10/25/2024 19:07:59,21,Female,More than 5 hours,Very high,More than 8 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,More than 2 hours
+10/25/2024 19:08:47,20,Female,Less than 1 hour,Low,4-6 hours,Occasionally,High,No,Rarely,Not involved,"Yes, sometimes",Low,Slightly negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 19:13:51,19,Female,3-5 hours,Moderate,6-8 hours,Rarely,Moderate,Yes,Rarely,Not involved,"No, not really",High,Moderately negative,No,Never,30 minutes to 1 hour
+10/25/2024 19:14:05,18,Female,3-5 hours,High,4-6 hours,Occasionally,Moderate,Yes,A few times a week,Moderately involved,"Yes, frequently",High,Highly negative,Yes,Often,Less than 30 minutes
+10/25/2024 19:14:16,19,Female,1-3 hours,Moderate,6-8 hours,Occasionally,Moderate,No,Rarely,Moderately involved,"Yes, frequently",Moderate,Slightly negative,No,Never,More than 2 hours
+10/25/2024 19:14:30,18,Male,More than 5 hours,High,Less than 4 hours,Often,High,Yes,Daily,Highly involved,"Yes, frequently",High,Positive,Yes,Always,30 minutes to 1 hour
+10/25/2024 19:14:51,18,Female,More than 5 hours,High,More than 8 hours,Rarely,Very low,Yes,A few times a week,Occasionally involved,"Yes, frequently",Moderate,Moderately negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 19:15:17,18,Female,1-3 hours,Moderate,6-8 hours,Often,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Moderate,Moderately negative,Yes,Rarely,1-2 hours
+10/25/2024 19:15:20,20,Male,Less than 1 hour,Low,More than 8 hours,Occasionally,Very high,No,Rarely,Not involved,"Yes, sometimes",Very low,No effect,No,Never,More than 2 hours
+10/25/2024 19:15:22,20,Female,3-5 hours,Very high,6-8 hours,Very frequently,Very high,No,A few times a week,Moderately involved,"Yes, frequently",Low,Highly negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 19:15:33,20,Female,More than 5 hours,High,4-6 hours,Very frequently,High,No,Rarely,Not involved,"No, never",Moderate,No effect,No,Never,More than 2 hours
+10/25/2024 19:15:35,25,Female,Less than 1 hour,Low,4-6 hours,Occasionally,Moderate,No,A few times a week,Occasionally involved,"Yes, sometimes",High,Slightly negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 19:15:35,21,Male,3-5 hours,High,Less than 4 hours,Very frequently,Low,Yes,A few times a week,Occasionally involved,"Yes, frequently",Moderate,Moderately negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 19:15:52,24,Female,More than 5 hours,Moderate,4-6 hours,Often,High,Yes,Daily,Occasionally involved,"No, never",High,Moderately negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 19:16:15,20,Female,1-3 hours,Moderate,6-8 hours,Occasionally,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Moderate,No effect,Yes,Rarely,More than 2 hours
+10/25/2024 19:16:18,21,Female,More than 5 hours,Moderate,6-8 hours,Occasionally,Moderate,No,Daily,Moderately involved,"No, never",Very high,Positive,Yes,Sometimes,1-2 hours
+10/25/2024 19:16:19,19,Female,1-3 hours,Moderate,4-6 hours,Very frequently,Moderate,No,Rarely,Not involved,"Yes, sometimes",Low,No effect,No,Rarely,More than 2 hours
+10/25/2024 19:16:20,20,Female,1-3 hours,High,6-8 hours,Occasionally,Moderate,Yes,Rarely,Not involved,"Yes, sometimes",Moderate,Slightly negative,Yes,Often,Less than 30 minutes
+10/25/2024 19:16:57,19,Male,More than 5 hours,Very high,More than 8 hours,Very frequently,Very high,No,Several times a day,Moderately involved,"Yes, sometimes",Very high,Moderately negative,No,Always,More than 2 hours
+10/25/2024 19:17:05,20,Female,3-5 hours,High,4-6 hours,Often,Low,Yes,Once a week,Moderately involved,"Yes, frequently",High,Moderately negative,Yes,Often,Less than 30 minutes
+10/25/2024 19:17:28,20,Female,3-5 hours,High,Less than 4 hours,Very frequently,Moderate,Yes,A few times a week,Moderately involved,"Yes, sometimes",Moderate,Moderately negative,Yes,Often,Less than 30 minutes
+10/25/2024 19:17:48,19,Female,Less than 1 hour,High,More than 8 hours,Occasionally,Low,No,A few times a week,Moderately involved,"No, not really",Low,Moderately negative,No,Sometimes,1-2 hours
+10/25/2024 19:18:31,20,Female,1-3 hours,Moderate,More than 8 hours,Often,Moderate,No,Rarely,Occasionally involved,"Yes, frequently",Moderate,Moderately negative,No,Sometimes,1-2 hours
+10/25/2024 19:18:54,19,Female,Less than 1 hour,Moderate,More than 8 hours,Rarely,High,No,Rarely,Not involved,"No, never",Very low,No effect,No,Never,More than 2 hours
+10/25/2024 19:20:29,18,Male,More than 5 hours,Very high,Less than 4 hours,Very frequently,Very low,Yes,A few times a week,Moderately involved,"Yes, sometimes",High,Highly negative,Yes,Often,Less than 30 minutes
+10/25/2024 19:22:19,21,Male,1-3 hours,Moderate,More than 8 hours,Occasionally,Moderate,Yes,Rarely,Occasionally involved,"Yes, sometimes",Moderate,Moderately negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 19:24:05,20,Female,Less than 1 hour,Low,More than 8 hours,Rarely,Moderate,No,Rarely,Not involved,"No, never",Very low,No effect,No,Never,More than 2 hours
+10/25/2024 19:24:13,19,Female,1-3 hours,Moderate,More than 8 hours,Rarely,High,No,Rarely,Not involved,"No, never",Low,Slightly negative,No,Never,More than 2 hours
+10/25/2024 19:26:09,19,Female,1-3 hours,Low,More than 8 hours,Often,Moderate,No,Rarely,Not involved,"Yes, frequently",Very low,No effect,No,Never,More than 2 hours
+10/25/2024 19:27:05,20,Female,3-5 hours,High,More than 8 hours,Occasionally,High,No,Once a week,Occasionally involved,"No, not really",Moderate,Slightly negative,No,Often,30 minutes to 1 hour
+10/25/2024 19:30:07,22,Female,Less than 1 hour,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Low,No effect,No,Sometimes,More than 2 hours
+10/25/2024 19:30:38,19,Male,More than 5 hours,Very high,4-6 hours,Very frequently,Moderate,Yes,A few times a week,Moderately involved,"Yes, frequently",Very high,Highly negative,Yes,Never,1-2 hours
+10/25/2024 19:31:49,20,Male,1-3 hours,High,Less than 4 hours,Occasionally,Moderate,No,Rarely,Not involved,"No, not really",Very low,Slightly negative,No,Rarely,Less than 30 minutes
+10/25/2024 19:36:53,20,Female,3-5 hours,Moderate,4-6 hours,Occasionally,Low,No,Daily,Highly involved,"No, never",Moderate,Slightly negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 19:37:02,21,Male,1-3 hours,High,6-8 hours,Often,Moderate,No,Rarely,Moderately involved,"Yes, frequently",Moderate,Moderately negative,No,Often,1-2 hours
+10/25/2024 19:37:37,23,Female,1-3 hours,Moderate,4-6 hours,Occasionally,Moderate,Yes,A few times a week,Not involved,"No, not really",Very high,Highly negative,Yes,Sometimes,1-2 hours
+10/25/2024 19:39:17,22,Male,3-5 hours,Moderate,More than 8 hours,Occasionally,Moderate,No,Rarely,Not involved,"No, not really",Low,No effect,No,Never,More than 2 hours
+10/25/2024 19:40:08,19,Female,More than 5 hours,Very high,6-8 hours,Often,Moderate,No,Rarely,Occasionally involved,"No, never",Moderate,Moderately negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 19:40:11,18,Female,3-5 hours,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Moderately involved,"Yes, sometimes",Moderate,Positive,No,Sometimes,Less than 30 minutes
+10/25/2024 19:41:44,20,Female,3-5 hours,Moderate,More than 8 hours,Very frequently,Moderate,No,Rarely,Occasionally involved,"No, never",Moderate,Moderately negative,No,Never,30 minutes to 1 hour
+10/25/2024 19:42:57,20,Female,3-5 hours,Moderate,More than 8 hours,Very frequently,Moderate,No,Rarely,Occasionally involved,"No, never",Moderate,Moderately negative,No,Often,30 minutes to 1 hour
+10/25/2024 19:44:21,19,Female,3-5 hours,Moderate,More than 8 hours,Often,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Moderate,Slightly negative,No,Rarely,Less than 30 minutes
+10/25/2024 19:46:17,24,Male,3-5 hours,Low,6-8 hours,Occasionally,High,No,Once a week,Moderately involved,"Yes, sometimes",High,No effect,No,Never,More than 2 hours
+10/25/2024 19:46:56,20,Female,3-5 hours,High,4-6 hours,Very frequently,Moderate,Yes,Rarely,Not involved,"Yes, frequently",Moderate,No effect,No,Often,1-2 hours
+10/25/2024 19:48:28,16,Female,1-3 hours,Moderate,More than 8 hours,Often,High,Yes,A few times a week,Moderately involved,"Yes, sometimes",Moderate,Positive,Yes,Sometimes,More than 2 hours
+10/25/2024 19:48:41,21,Male,3-5 hours,High,4-6 hours,Occasionally,Moderate,No,Rarely,Occasionally involved,"No, not really",Moderate,Slightly negative,No,Sometimes,Less than 30 minutes
+10/25/2024 19:48:43,21,Male,1-3 hours,Moderate,6-8 hours,Occasionally,High,No,Rarely,Not involved,"No, never",Moderate,No effect,Yes,Sometimes,1-2 hours
+10/25/2024 19:49:03,20,Female,3-5 hours,Moderate,6-8 hours,Often,Moderate,No,Rarely,Not involved,"Yes, sometimes",Low,Slightly negative,No,Never,More than 2 hours
+10/25/2024 19:49:06,18,Male,Less than 1 hour,High,4-6 hours,Occasionally,High,Yes,Daily,Moderately involved,"Yes, frequently",High,Moderately negative,No,Often,30 minutes to 1 hour
+10/25/2024 19:49:17,20,Female,3-5 hours,Very high,4-6 hours,Often,Moderate,Yes,Rarely,Moderately involved,"Yes, sometimes",Moderate,Moderately negative,No,Often,Less than 30 minutes
+10/25/2024 19:49:53,20,Male,3-5 hours,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",High,Slightly negative,Yes,Often,30 minutes to 1 hour
+10/25/2024 19:51:03,19,Female,1-3 hours,Moderate,More than 8 hours,Often,Low,No,Rarely,Not involved,"No, not really",Low,Moderately negative,No,Rarely,More than 2 hours
+10/25/2024 19:52:52,20,Female,1-3 hours,Moderate,6-8 hours,Very frequently,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Moderate,Slightly negative,Yes,Rarely,1-2 hours
+10/25/2024 19:54:02,19,Female,1-3 hours,Moderate,6-8 hours,Occasionally,High,No,Rarely,Not involved,"No, never",Very low,Slightly negative,No,Never,30 minutes to 1 hour
+10/25/2024 19:57:35,21,Female,More than 5 hours,Very high,More than 8 hours,Rarely,Very high,No,A few times a week,Moderately involved,"Yes, sometimes",Moderate,Positive,No,Sometimes,More than 2 hours
+10/25/2024 19:59:13,20,Male,More than 5 hours,Moderate,4-6 hours,Occasionally,Moderate,No,A few times a week,Moderately involved,"Yes, frequently",Moderate,Highly negative,No,Sometimes,Less than 30 minutes
+10/25/2024 19:59:37,18,Female,Less than 1 hour,Moderate,4-6 hours,Occasionally,Moderate,No,Once a week,Moderately involved,"Yes, sometimes",Moderate,Positive,Yes,Sometimes,1-2 hours
+10/25/2024 20:00:18,22,Female,1-3 hours,Moderate,6-8 hours,Often,Moderate,Yes,Several times a day,Moderately involved,"Yes, sometimes",Moderate,Positive,Yes,Sometimes,More than 2 hours
+10/25/2024 20:00:45,20,Male,1-3 hours,Moderate,6-8 hours,Rarely,Moderate,No,A few times a week,Occasionally involved,"No, never",Low,Slightly negative,No,Rarely,More than 2 hours
+10/25/2024 20:01:10,24,Female,More than 5 hours,Very high,Less than 4 hours,Occasionally,Moderate,Yes,A few times a week,Moderately involved,"Yes, sometimes",Moderate,Highly negative,Yes,Rarely,Less than 30 minutes
+10/25/2024 20:01:27,19,Male,1-3 hours,Moderate,6-8 hours,Occasionally,High,No,Rarely,Not involved,"No, not really",Very low,Slightly negative,No,Never,30 minutes to 1 hour
+10/25/2024 20:16:19,19,Female,1-3 hours,High,6-8 hours,Occasionally,Low,No,Rarely,Not involved,"No, never",Very low,Moderately negative,Yes,Rarely,Less than 30 minutes
+10/25/2024 20:16:45,18,Female,Less than 1 hour,Moderate,6-8 hours,Often,High,No,Rarely,Highly involved,"Yes, sometimes",Moderate,Moderately negative,No,Sometimes,1-2 hours
+10/25/2024 20:19:47,19,Female,3-5 hours,High,4-6 hours,Often,Moderate,No,Rarely,Not involved,"Yes, sometimes",Very low,No effect,No,Sometimes,30 minutes to 1 hour
+10/25/2024 20:21:19,18,Male,More than 5 hours,Very high,6-8 hours,Occasionally,Very high,No,Daily,Moderately involved,"No, not really",Moderate,Moderately negative,Yes,Rarely,30 minutes to 1 hour
+10/25/2024 20:22:09,25,Female,1-3 hours,Moderate,4-6 hours,Occasionally,Low,Yes,Daily,Occasionally involved,"No, not really",Low,No effect,Yes,Never,More than 2 hours
+10/25/2024 20:22:14,20,Male,1-3 hours,Very high,6-8 hours,Often,Moderate,No,Once a week,Occasionally involved,"Yes, frequently",Low,Slightly negative,Yes,Rarely,1-2 hours
+10/25/2024 20:22:59,19,Female,More than 5 hours,High,4-6 hours,Often,Moderate,No,Rarely,Moderately involved,"Yes, sometimes",Moderate,Moderately negative,No,Sometimes,1-2 hours
+10/25/2024 20:23:01,22,Male,1-3 hours,High,4-6 hours,Very frequently,Moderate,No,A few times a week,Moderately involved,"Yes, sometimes",High,Highly negative,No,Often,1-2 hours
+10/25/2024 20:28:17,19,Female,3-5 hours,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Occasionally involved,"No, not really",Low,Moderately negative,No,Sometimes,1-2 hours
+10/25/2024 20:29:10,21,Male,Less than 1 hour,Moderate,6-8 hours,Often,Moderate,No,Rarely,Not involved,"Yes, sometimes",Low,Positive,No,Never,More than 2 hours
+10/25/2024 20:33:02,20,Male,1-3 hours,Moderate,6-8 hours,Occasionally,Moderate,Yes,Rarely,Occasionally involved,"No, not really",Very low,Moderately negative,No,Never,30 minutes to 1 hour
+10/25/2024 20:34:16,20,Male,More than 5 hours,Moderate,6-8 hours,Occasionally,Moderate,No,Rarely,Not involved,"Yes, sometimes",Moderate,Slightly negative,Yes,Always,Less than 30 minutes
+10/25/2024 20:39:13,19,Male,1-3 hours,Moderate,Less than 4 hours,Rarely,Low,No,Rarely,Occasionally involved,"No, not really",Moderate,No effect,Yes,Rarely,30 minutes to 1 hour
+10/25/2024 20:45:24,18,Female,Less than 1 hour,Moderate,6-8 hours,Often,Moderate,No,Rarely,Not involved,"No, never",Low,No effect,No,Rarely,1-2 hours
+10/25/2024 20:59:44,21,Male,1-3 hours,High,4-6 hours,Often,Moderate,Yes,Rarely,Not involved,"No, not really",Moderate,Slightly negative,Yes,Rarely,More than 2 hours
+10/25/2024 21:06:38,19,Female,3-5 hours,Moderate,6-8 hours,Occasionally,Moderate,No,Rarely,Moderately involved,"Yes, sometimes",Very low,Moderately negative,No,Never,More than 2 hours
+10/25/2024 21:07:22,20,Female,3-5 hours,Moderate,6-8 hours,Occasionally,Moderate,No,A few times a week,Occasionally involved,"No, never",Moderate,Positive,No,Sometimes,Less than 30 minutes
+10/25/2024 21:07:32,20,Female,1-3 hours,Low,4-6 hours,Very frequently,High,No,Once a week,Occasionally involved,"No, not really",Low,Slightly negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 21:08:15,21,Female,1-3 hours,High,4-6 hours,Occasionally,Moderate,No,Once a week,Not involved,"Yes, sometimes",Low,Highly negative,No,Sometimes,More than 2 hours
+10/25/2024 21:08:46,18,Female,1-3 hours,Low,6-8 hours,Often,Low,No,Once a week,Moderately involved,"Yes, sometimes",Moderate,Slightly negative,No,Never,1-2 hours
+10/25/2024 21:09:15,19,Female,Less than 1 hour,Very high,Less than 4 hours,Often,High,No,A few times a week,Moderately involved,"Yes, frequently",Very high,Moderately negative,No,Always,1-2 hours
+10/25/2024 21:11:38,20,Male,1-3 hours,Very high,4-6 hours,Very frequently,Very high,No,Rarely,Not involved,"No, never",Very low,Moderately negative,Yes,Sometimes,1-2 hours
+10/25/2024 21:12:27,20,Female,1-3 hours,Moderate,6-8 hours,Occasionally,Moderate,No,Rarely,Not involved,"No, never",Very low,Positive,No,Sometimes,More than 2 hours
+10/25/2024 21:12:53,20,Female,1-3 hours,Moderate,6-8 hours,Often,Moderate,No,Rarely,Not involved,"Yes, sometimes",Low,Slightly negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 21:13:37,21,Male,1-3 hours,Moderate,4-6 hours,Often,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Moderate,Slightly negative,No,Sometimes,Less than 30 minutes
+10/25/2024 21:18:56,20,Male,Less than 1 hour,High,6-8 hours,Rarely,Moderate,No,Rarely,Not involved,"No, never",Very low,No effect,No,Never,1-2 hours
+10/25/2024 21:21:47,19,Female,1-3 hours,High,6-8 hours,Occasionally,Moderate,No,Rarely,Moderately involved,"Yes, sometimes",Moderate,Highly negative,No,Sometimes,1-2 hours
+10/25/2024 21:22:00,19,Female,3-5 hours,Very high,4-6 hours,Often,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",High,Highly negative,No,Sometimes,Less than 30 minutes
+10/25/2024 21:24:43,18,Female,3-5 hours,Moderate,6-8 hours,Often,Moderate,No,Rarely,Occasionally involved,"No, not really",Low,No effect,Yes,Rarely,1-2 hours
+10/25/2024 21:25:16,18,Female,Less than 1 hour,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 21:26:11,19,Male,3-5 hours,High,6-8 hours,Occasionally,Low,No,Rarely,Not involved,"Yes, sometimes",Low,Slightly negative,Yes,Sometimes,1-2 hours
+10/25/2024 21:26:33,18,Female,Less than 1 hour,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 21:27:41,18,Female,Less than 1 hour,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 21:29:32,18,Female,Less than 1 hour,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 21:30:48,18,Female,Less than 1 hour,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 21:31:02,20,Female,3-5 hours,Moderate,6-8 hours,Very frequently,Moderate,No,Rarely,Not involved,"No, not really",Moderate,Slightly negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 21:31:17,18,Female,More than 5 hours,Moderate,4-6 hours,Often,High,No,Rarely,Occasionally involved,"Yes, sometimes",Very low,No effect,No,Rarely,1-2 hours
+10/25/2024 21:31:56,18,Female,Less than 1 hour,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 21:32:41,18,Female,Less than 1 hour,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 21:33:38,18,Female,More than 5 hours,Moderate,6-8 hours,Occasionally,High,No,Rarely,Occasionally involved,"Yes, sometimes",Very low,No effect,No,Rarely,1-2 hours
+10/25/2024 21:34:18,18,Female,Less than 1 hour,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 21:34:31,18,Female,1-3 hours,Moderate,6-8 hours,Often,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Moderate,Moderately negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 21:34:54,18,Female,More than 5 hours,Moderate,4-6 hours,Occasionally,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Very low,No effect,No,Rarely,1-2 hours
+10/25/2024 21:34:55,19,Female,Less than 1 hour,High,4-6 hours,Occasionally,High,Yes,Rarely,Not involved,"No, not really",Very low,No effect,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 21:36:16,18,Female,Less than 1 hour,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 21:36:33,18,Female,3-5 hours,High,6-8 hours,Occasionally,High,Yes,A few times a week,Occasionally involved,"Yes, sometimes",Moderate,Moderately negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 21:37:09,20,Male,3-5 hours,Moderate,6-8 hours,Occasionally,Moderate,Yes,A few times a week,Moderately involved,"No, not really",Moderate,Highly negative,Yes,Sometimes,More than 2 hours
+10/25/2024 21:37:16,19,Female,1-3 hours,High,6-8 hours,Often,Moderate,Yes,Rarely,Occasionally involved,"Yes, frequently",Very low,Slightly negative,Yes,Rarely,1-2 hours
+10/25/2024 21:37:37,19,Female,3-5 hours,High,6-8 hours,Often,Low,No,A few times a week,Occasionally involved,"Yes, sometimes",Moderate,Highly negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 21:38:57,20,Female,1-3 hours,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 21:39:54,21,Female,1-3 hours,Moderate,6-8 hours,Occasionally,Moderate,Yes,Once a week,Moderately involved,"No, not really",Moderate,Moderately negative,No,Sometimes,Less than 30 minutes
+10/25/2024 21:40:21,19,Female,1-3 hours,Moderate,6-8 hours,Occasionally,Moderate,No,Rarely,Not involved,"No, never",Very low,No effect,No,Never,1-2 hours
+10/25/2024 21:43:21,19,Female,3-5 hours,Moderate,4-6 hours,Occasionally,Moderate,No,Rarely,Occasionally involved,"No, not really",Low,Slightly negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 21:45:20,22,Female,1-3 hours,Very high,4-6 hours,Often,Moderate,No,Rarely,Highly involved,"Yes, sometimes",High,Highly negative,Yes,Rarely,Less than 30 minutes
+10/25/2024 21:46:35,18,Female,More than 5 hours,High,6-8 hours,Often,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Very low,Slightly negative,Yes,Never,Less than 30 minutes
+10/25/2024 21:46:54,18,Male,More than 5 hours,High,Less than 4 hours,Occasionally,Moderate,No,A few times a week,Occasionally involved,"No, never",Low,Slightly negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 21:47:19,17,Male,More than 5 hours,Very high,More than 8 hours,Very frequently,Very high,No,Several times a day,Highly involved,"No, never",Very high,Positive,No,Always,More than 2 hours
+10/25/2024 21:47:39,17,Male,Less than 1 hour,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 21:48:34,20,Female,1-3 hours,Moderate,4-6 hours,Often,Low,No,Rarely,Not involved,"No, never",Very low,Highly negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 21:48:48,20,Female,Less than 1 hour,Very high,6-8 hours,Occasionally,Moderate,No,A few times a week,Moderately involved,"No, not really",Moderate,Moderately negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 21:51:33,18,Female,1-3 hours,Moderate,6-8 hours,Rarely,Low,No,Rarely,Not involved,"Yes, frequently",Low,Positive,No,Sometimes,30 minutes to 1 hour
+10/25/2024 21:55:28,19,Female,3-5 hours,High,4-6 hours,Often,Very low,Yes,Several times a day,Not involved,"No, not really",Moderate,Highly negative,No,Often,30 minutes to 1 hour
+10/25/2024 21:56:52,19,Male,1-3 hours,Low,6-8 hours,Rarely,Very low,No,Rarely,Not involved,"Yes, frequently",Low,Positive,No,Sometimes,30 minutes to 1 hour
+10/25/2024 21:58:52,21,Male,More than 5 hours,Moderate,6-8 hours,Occasionally,Moderate,Yes,Rarely,Occasionally involved,"Yes, sometimes",Moderate,Moderately negative,No,Rarely,1-2 hours
+10/25/2024 22:31:48,21,Male,1-3 hours,Moderate,4-6 hours,Often,Moderate,Yes,Once a week,Occasionally involved,"Yes, sometimes",Moderate,Highly negative,Yes,Rarely,Less than 30 minutes
+10/25/2024 22:32:27,19,Male,3-5 hours,Very high,6-8 hours,Very frequently,Moderate,Yes,Once a week,Occasionally involved,"Yes, frequently",Very low,No effect,Yes,Never,30 minutes to 1 hour
+10/25/2024 22:33:02,22,Male,More than 5 hours,Moderate,6-8 hours,Occasionally,Moderate,Yes,Daily,Occasionally involved,"Yes, frequently",Moderate,Moderately negative,Yes,Rarely,30 minutes to 1 hour
+10/25/2024 22:33:37,23,Male,1-3 hours,Moderate,6-8 hours,Very frequently,Moderate,Yes,Several times a day,Occasionally involved,"Yes, sometimes",Very high,Highly negative,Yes,Always,More than 2 hours
+10/25/2024 22:34:41,20,Male,3-5 hours,Moderate,6-8 hours,Rarely,Moderate,No,Once a week,Highly involved,"No, not really",Low,Moderately negative,No,Never,1-2 hours
+10/25/2024 22:34:52,24,Male,3-5 hours,Moderate,6-8 hours,Occasionally,High,Yes,Once a week,Moderately involved,"Yes, sometimes",Moderate,Slightly negative,Yes,Sometimes,1-2 hours
+10/25/2024 22:37:06,20,Female,More than 5 hours,High,6-8 hours,Occasionally,Moderate,No,Rarely,Not involved,"Yes, frequently",Moderate,Moderately negative,No,Never,Less than 30 minutes
+10/25/2024 22:42:24,20,Male,3-5 hours,High,4-6 hours,Occasionally,High,Yes,A few times a week,Occasionally involved,"Yes, sometimes",High,Moderately negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 22:43:00,19,Male,3-5 hours,High,6-8 hours,Very frequently,High,No,A few times a week,Occasionally involved,"No, not really",Moderate,Slightly negative,Yes,Rarely,30 minutes to 1 hour
+10/25/2024 22:43:31,22,Female,3-5 hours,High,6-8 hours,Occasionally,Moderate,No,A few times a week,Moderately involved,"Yes, sometimes",Moderate,Highly negative,No,Never,1-2 hours
+10/25/2024 22:44:04,20,Male,1-3 hours,Moderate,6-8 hours,Rarely,Moderate,No,Rarely,Not involved,"Yes, sometimes",Moderate,No effect,No,Never,More than 2 hours
+10/25/2024 22:44:08,21,Male,3-5 hours,Moderate,6-8 hours,Occasionally,Moderate,No,Daily,Moderately involved,"Yes, sometimes",Moderate,Highly negative,No,Rarely,1-2 hours
+10/25/2024 22:44:39,18,Female,3-5 hours,High,4-6 hours,Occasionally,Moderate,Yes,A few times a week,Not involved,"No, not really",Moderate,Moderately negative,No,Often,30 minutes to 1 hour
+10/25/2024 22:47:35,20,Male,Less than 1 hour,Low,Less than 4 hours,Occasionally,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Low,Moderately negative,No,Rarely,More than 2 hours
+10/25/2024 22:47:48,18,Male,1-3 hours,Moderate,6-8 hours,Occasionally,Moderate,Yes,A few times a week,Occasionally involved,"Yes, sometimes",Very low,Slightly negative,No,Rarely,Less than 30 minutes
+10/25/2024 22:47:57,21,Male,Less than 1 hour,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Never,30 minutes to 1 hour
+10/25/2024 22:48:14,20,Female,3-5 hours,High,6-8 hours,Often,Moderate,Yes,A few times a week,Occasionally involved,"Yes, sometimes",Moderate,Moderately negative,Yes,Sometimes,1-2 hours
+10/25/2024 22:52:19,22,Male,3-5 hours,High,More than 8 hours,Often,Low,Yes,Daily,Moderately involved,"Yes, sometimes",Moderate,Highly negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 22:54:09,21,Male,More than 5 hours,Very high,6-8 hours,Occasionally,Moderate,No,Rarely,Moderately involved,"Yes, sometimes",Moderate,Slightly negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 22:54:19,21,Male,More than 5 hours,Moderate,6-8 hours,Very frequently,Moderate,No,Several times a day,Occasionally involved,"Yes, sometimes",Moderate,Moderately negative,Yes,Rarely,30 minutes to 1 hour
+10/25/2024 23:01:24,22,Male,More than 5 hours,Moderate,4-6 hours,Occasionally,Moderate,No,Rarely,Moderately involved,"Yes, sometimes",Moderate,Moderately negative,Yes,Sometimes,1-2 hours
+10/25/2024 23:31:01,19,Male,3-5 hours,Moderate,4-6 hours,Occasionally,High,No,Rarely,Not involved,"Yes, sometimes",Very low,Moderately negative,No,Rarely,1-2 hours
+10/25/2024 23:44:07,20,Female,1-3 hours,Low,4-6 hours,Often,Moderate,No,A few times a week,Occasionally involved,"No, not really",Moderate,Moderately negative,No,Sometimes,30 minutes to 1 hour
+10/25/2024 23:44:42,20,Male,3-5 hours,High,Less than 4 hours,Occasionally,Moderate,Yes,Once a week,Not involved,"Yes, sometimes",Moderate,Slightly negative,No,Rarely,Less than 30 minutes
+10/25/2024 23:45:18,18,Female,1-3 hours,Moderate,4-6 hours,Occasionally,Moderate,Yes,Rarely,Moderately involved,"No, not really",High,Moderately negative,Yes,Rarely,30 minutes to 1 hour
+10/25/2024 23:45:55,19,Male,Less than 1 hour,Moderate,6-8 hours,Rarely,Very low,No,Rarely,Occasionally involved,"No, not really",Moderate,Slightly negative,No,Often,1-2 hours
+10/25/2024 23:45:59,20,Male,1-3 hours,Moderate,4-6 hours,Rarely,Moderate,Yes,Rarely,Moderately involved,"No, not really",Moderate,Highly negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 23:46:32,20,Male,More than 5 hours,Moderate,Less than 4 hours,Rarely,Moderate,Yes,A few times a week,Not involved,"Yes, sometimes",Very low,Slightly negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 23:46:58,19,Male,3-5 hours,Moderate,6-8 hours,Rarely,Low,Yes,Rarely,Occasionally involved,"Yes, sometimes",High,Moderately negative,Yes,Rarely,30 minutes to 1 hour
+10/25/2024 23:47:22,20,Female,Less than 1 hour,Moderate,Less than 4 hours,Rarely,Very low,No,A few times a week,Occasionally involved,"No, not really",Moderate,Slightly negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 23:47:33,19,Female,1-3 hours,Moderate,4-6 hours,Rarely,Moderate,No,Rarely,Moderately involved,"Yes, frequently",Moderate,Moderately negative,No,Rarely,30 minutes to 1 hour
+10/25/2024 23:48:11,18,Male,Less than 1 hour,Moderate,Less than 4 hours,Occasionally,Low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Sometimes,Less than 30 minutes
+10/25/2024 23:48:12,19,Female,3-5 hours,Very high,More than 8 hours,Rarely,Moderate,No,Rarely,Highly involved,"No, never",Very high,Positive,Yes,Rarely,1-2 hours
+10/25/2024 23:48:44,20,Female,1-3 hours,High,6-8 hours,Rarely,High,No,Rarely,Moderately involved,"Yes, frequently",Moderate,Highly negative,No,Rarely,1-2 hours
+10/25/2024 23:48:44,20,Female,1-3 hours,Moderate,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"No, not really",Moderate,Slightly negative,Yes,Rarely,30 minutes to 1 hour
+10/25/2024 23:49:22,19,Male,1-3 hours,Moderate,Less than 4 hours,Rarely,Very low,Yes,Rarely,Moderately involved,"No, not really",Very low,Moderately negative,Yes,Rarely,Less than 30 minutes
+10/25/2024 23:49:28,18,Female,3-5 hours,High,Less than 4 hours,Rarely,Very high,No,Rarely,Highly involved,"No, not really",Moderate,Highly negative,Yes,Rarely,30 minutes to 1 hour
+10/25/2024 23:49:56,20,Female,3-5 hours,High,4-6 hours,Rarely,Moderate,No,A few times a week,Occasionally involved,"No, never",Moderate,Slightly negative,No,Sometimes,More than 2 hours
+10/25/2024 23:50:02,18,Female,3-5 hours,Moderate,6-8 hours,Often,Moderate,Yes,A few times a week,Occasionally involved,"No, not really",Very low,Highly negative,No,Often,1-2 hours
+10/25/2024 23:50:26,19,Female,1-3 hours,Moderate,6-8 hours,Rarely,High,No,Once a week,Occasionally involved,"Yes, sometimes",Low,Slightly negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 23:51:07,20,Female,1-3 hours,Moderate,Less than 4 hours,Rarely,Moderate,Yes,A few times a week,Occasionally involved,"Yes, sometimes",Moderate,Slightly negative,Yes,Sometimes,Less than 30 minutes
+10/25/2024 23:51:52,20,Male,Less than 1 hour,Moderate,4-6 hours,Occasionally,Low,No,A few times a week,Occasionally involved,"Yes, sometimes",Very low,No effect,Yes,Never,Less than 30 minutes
+10/25/2024 23:52:18,19,Female,3-5 hours,Low,Less than 4 hours,Rarely,Very low,Yes,Rarely,Not involved,"Yes, frequently",Very low,No effect,Yes,Rarely,Less than 30 minutes
+10/25/2024 23:52:40,20,Female,Less than 1 hour,Moderate,Less than 4 hours,Occasionally,Moderate,Yes,A few times a week,Occasionally involved,"Yes, frequently",Very low,Moderately negative,Yes,Rarely,Less than 30 minutes
+10/25/2024 23:53:28,19,Male,More than 5 hours,Low,4-6 hours,Occasionally,Very low,Yes,Once a week,Occasionally involved,"Yes, sometimes",Low,Slightly negative,Yes,Rarely,1-2 hours
+10/25/2024 23:54:06,20,Female,3-5 hours,Moderate,4-6 hours,Rarely,High,No,Once a week,Occasionally involved,"Yes, frequently",Moderate,Moderately negative,No,Rarely,1-2 hours
+10/25/2024 23:54:43,20,Female,More than 5 hours,Moderate,4-6 hours,Rarely,Low,Yes,A few times a week,Moderately involved,"Yes, frequently",Moderate,Slightly negative,Yes,Sometimes,30 minutes to 1 hour
+10/25/2024 23:56:06,19,Male,Less than 1 hour,Low,Less than 4 hours,Rarely,Moderate,Yes,Rarely,Not involved,"Yes, sometimes",Very low,Slightly negative,Yes,Rarely,30 minutes to 1 hour
+10/26/2024 0:02:00,18,Female,Less than 1 hour,Very high,6-8 hours,Occasionally,Very high,No,Once a week,Occasionally involved,"Yes, frequently",Very low,No effect,No,Sometimes,Less than 30 minutes
+10/26/2024 0:02:30,19,Male,3-5 hours,High,Less than 4 hours,Occasionally,Moderate,Yes,A few times a week,Occasionally involved,"Yes, sometimes",Very high,Moderately negative,Yes,Sometimes,30 minutes to 1 hour
+10/26/2024 0:03:19,20,Male,1-3 hours,High,6-8 hours,Occasionally,Moderate,No,A few times a week,Not involved,"No, not really",Low,Moderately negative,No,Sometimes,More than 2 hours
+10/26/2024 0:03:51,20,Male,1-3 hours,Moderate,6-8 hours,Very frequently,Moderate,No,A few times a week,Not involved,"Yes, sometimes",Very high,Highly negative,No,Sometimes,More than 2 hours
+10/26/2024 0:04:26,20,Female,3-5 hours,Moderate,Less than 4 hours,Occasionally,Very low,No,A few times a week,Highly involved,"Yes, sometimes",Very low,Slightly negative,Yes,Sometimes,30 minutes to 1 hour
+10/26/2024 0:05:00,25,Female,3-5 hours,Moderate,4-6 hours,Occasionally,Moderate,No,A few times a week,Occasionally involved,"Yes, sometimes",High,Moderately negative,No,Sometimes,30 minutes to 1 hour
+10/26/2024 0:05:23,19,Male,3-5 hours,Moderate,4-6 hours,Rarely,Very low,Yes,Rarely,Moderately involved,"Yes, frequently",Very low,Slightly negative,Yes,Rarely,30 minutes to 1 hour
+10/26/2024 0:05:39,23,Female,3-5 hours,Moderate,6-8 hours,Very frequently,Very high,No,A few times a week,Occasionally involved,"Yes, sometimes",Moderate,Slightly negative,No,Sometimes,30 minutes to 1 hour
+10/26/2024 0:06:19,18,Female,1-3 hours,Moderate,4-6 hours,Rarely,Moderate,No,Once a week,Occasionally involved,"Yes, sometimes",Moderate,Moderately negative,Yes,Sometimes,30 minutes to 1 hour
+10/26/2024 0:08:43,19,Female,3-5 hours,Moderate,4-6 hours,Occasionally,Moderate,Yes,A few times a week,Occasionally involved,"Yes, frequently",Moderate,Highly negative,No,Sometimes,1-2 hours
+10/26/2024 0:28:37,19,Male,3-5 hours,High,4-6 hours,Occasionally,Moderate,No,Rarely,Not involved,"No, never",High,Slightly negative,No,Never,Less than 30 minutes
+10/26/2024 6:33:28,19,Female,1-3 hours,Moderate,More than 8 hours,Often,Moderate,No,Rarely,Occasionally involved,"Yes, sometimes",Low,Slightly negative,No,Sometimes,30 minutes to 1 hour
+10/26/2024 6:41:54,21,Male,1-3 hours,Moderate,More than 8 hours,Occasionally,Moderate,No,Rarely,Occasionally involved,"Yes, frequently",Low,Slightly negative,No,Sometimes,30 minutes to 1 hour
